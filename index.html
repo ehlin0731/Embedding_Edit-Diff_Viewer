@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embedding Edit-Diff Viewer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Embedding Edit-Diff Viewer</div>
+  <div class="pair" id="pair"></div>
+  <div class="cost"><span>edit cost</span><b id="D"></b></div>
+</header>
+<main>
+  <section class="panel" id="p-step">
+    <div class="ph"><b>Step detail</b><span>Selected step: already matched, still unmatched, and the step itself</span></div>
+    <div class="pb" id="v-step"></div>
+  </section>
+  <section class="panel" id="p-tree">
+    <div class="ph"><b>Edit tree</b><span>How A became B, and what each step cost</span></div>
+    <div class="pb" id="v-tree"></div>
+  </section>
+  <section class="panel" id="p-ab">
+    <div class="ph"><b>A | B</b><span>Groups found by the script, shown in both embeddings</span></div>
+    <div class="pb" id="v-ab"></div>
+  </section>
+</main>
+<div id="tip"></div>
+<script src="lib/d3.v7.min.js"></script>
+<script src="data/data.js"></script>
+<script src="js/geom.js"></script>
+<script src="js/color.js"></script>
+<script src="js/tooltip.js"></script>
+<script src="js/viewTree.js"></script>
+<script src="js/viewStep.js"></script>
+<script src="js/viewAB.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
